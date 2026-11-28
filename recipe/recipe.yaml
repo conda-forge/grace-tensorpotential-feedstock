@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: grace-tensorpotential
-  version: "0.6.2.1"
+  version: "0.6.2.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/tensorpotential/tensorpotential-${{ version }}.tar.gz
-  sha256: 6b1352abcf09c3b4051539e58a7bff8ebbb9d8d700cf5f2f81e44ddd35b7c0f2
+  sha256: f7591b97a4f15374098184e304d4547c1ec6e1eefa19c1c7cb18d18ea392bc47
 
 build:
   number: 0
